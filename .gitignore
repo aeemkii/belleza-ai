@@ -1,0 +1,28 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Папки с фото и чеками (они будут создаваться на сервере)
+user_photos/
+receipts/
+skin_questions/
+
+# Файлы конфигурации с секретами (не загружаем токены!)
+.env
+*.env
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Временные файлы
+temp_*.jpg
+*.log
